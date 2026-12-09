@@ -1,0 +1,6 @@
+{
+  "name": "MYRA AI",
+  "description": "MYRA AI – Smart Voice Assistant, Realistic Hindi & English Neural Voice, Wake Word & Smart Lock optimized for POCO F7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
